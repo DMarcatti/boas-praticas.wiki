@@ -1,5 +1,3 @@
-# Conteúdo do documento de boas práticas com Design Patterns em Java (texto simples)
-design_patterns_text = """
 🧩 Boas Práticas com Design Patterns em Java
 
 📌 Objetivo:
